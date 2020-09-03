@@ -3,6 +3,6 @@
 Перейдите на сайт разработчиков [«Jinx!»](http://www.live-leds.de/downloads/) и скачайте приложение. 
 Распакуйте архив с программой в отдельную папку. Запустите приложение
 
-![Главное окно Jinx 2.4](https://github.com/vvip-68/GyverWallWiFi/blob/master/wiki/jinx/001.png)
+![Главное окно Jinx 2.4](https://github.com/vvip-68/GyverPanelWiFi/blob/master/wiki/Jinx/001.png)
 
 
