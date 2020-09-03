@@ -140,13 +140,13 @@
 
 Найдите cохраненный файл в папке, которую вы настроиле на Шаге 3  
 
-![Start output](https://github.com/vvip-68/GyverPanelWiFi/blob/master/wiki/Jinx/021.png)  
+![Find output](https://github.com/vvip-68/GyverPanelWiFi/blob/master/wiki/Jinx/021.png)  
 
 Откройте в Проводнике вашу SD-карту  
 Создайте в корне SD арточки папку, соответствующую размерам вашей матрицы.  
 В примере это папка "48x16".
 
-![Start output](https://github.com/vvip-68/GyverPanelWiFi/blob/master/wiki/Jinx/022.png)  
+![Copy output file](https://github.com/vvip-68/GyverPanelWiFi/blob/master/wiki/Jinx/022.png)  
 
 Скопируйте файл из папки Jinx в папку на SD карточке. Файл может иметь любое имя, но расширение файла должно обязательно быть ".out"  
 Имена файлов можете задать просто по порядку "001.out", "002.out", "003.out" и так далее  
