@@ -65,6 +65,7 @@
 
 ![Output patch - Select Device](https://github.com/vvip-68/GyverPanelWiFi/blob/master/wiki/Jinx/010.png)  
 
+Выберите левую верхнюю ячейку виртуальной матрицы   
 Нажмите кнопку "Fast Patch"  
 
 ![Output patch - Select Device](https://github.com/vvip-68/GyverPanelWiFi/blob/master/wiki/Jinx/011.png)  
@@ -72,8 +73,7 @@
 1. Укажите размеры матрицы  
 2. Выберите устройство  
 3. Выберите порядок следования цветов в вашей ленте. Возможно с этим параметром придется поэкспериментировать, если в результате экспорта эффект отображается не теми цветами.
-4. Выберите левую верхнюю ячейку виртуальной матрицы
-5. Выберите направление светодиодов из угла подключения матрицы В комбобоксе "Patch Mode"
+4. Выберите направление светодиодов из угла подключения матрицы В комбобоксе "Patch Mode"
 
 ![Fast Patch](https://github.com/vvip-68/GyverPanelWiFi/blob/master/wiki/Jinx/012.png)  
 
