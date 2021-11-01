@@ -277,6 +277,6 @@
 ![Start output](https://github.com/vvip-68/GyverPanelWiFi/blob/master/wiki/E131/030.png)  
 
 Для начала трансляции эффекта на устройства-приемники выберите в меню **"Setup"** пункт **"Start Output"**. 
-Для остановке трансляции повторно выберите этот же пункт меню.  
+Для остановки трансляции повторно выберите этот же пункт меню.  
 
 ![Start output](https://github.com/vvip-68/GyverPanelWiFi/blob/master/wiki/E131/031.png)  
